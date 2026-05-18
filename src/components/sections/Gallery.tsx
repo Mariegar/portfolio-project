@@ -10,7 +10,7 @@ const PLACEHOLDER_COUNT = 15;
 export function Gallery() {
   const [startIndex, setStartIndex] = useState(0);
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
-  const visibleCount = 5;
+  const visibleCount = 2;
   const maxStart = Math.max(0, PLACEHOLDER_COUNT - visibleCount);
 
   function prev() {
@@ -48,9 +48,22 @@ export function Gallery() {
                   )}
                   onClick={() => setActiveIndex(activeIndex === i ? null : i)}
                 >
-                  <div className="flex h-full w-full items-center justify-center bg-muted text-muted-foreground">
-                    <span className="text-xs font-medium">{i + 1}</span>
-                  </div>
+                    <img
+                      src={i === 0 ? "/webpage.png" : "/webpage2.png"}
+                      alt="Gallery"
+                      className="h-full w-full object-cover"
+                />
+                
+                {activeIndex === i && (
+                <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80">
+                <img
+                    src={i === 0 ? "/webpage.png" : "/webpage2.png"}
+                    alt="Expanded"
+                    className="max-h-[90%] max-w-[90%] rounded-lg"
+                />
+                </div>
+            )}
+
                 </Card>
               );
             })}

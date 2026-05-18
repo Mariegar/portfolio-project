@@ -1,92 +1,131 @@
 export const site = {
-  name: "Kier Patrick Empang",
+  name: "Mariegar Tayobong",
   location: "Butuan City, Philippines",
-  tagline: "Software Engineer | Web Developer | UX/UI Designer",
+  tagline: "Aspiring Web Designer | BSIT Student | Front-End Learner",
   /** Optional: URL to profile image (e.g. /avatar.jpg). Leave empty for initials placeholder. */
-  avatarUrl: "" as string | undefined,
+  avatarUrl: "/mariegar profile.jpg",
   /** Show verified checkmark next to name */
   verified: true,
   /** Optional: Facebook profile URL – verified badge links here when set */
-  facebookUrl: "" as string | undefined,
-  email: "your@email.com",
-  calendlyUrl: "https://calendly.com/your-link",
+  facebookUrl: "https://web.facebook.com/mariegar.tayobong" as string | undefined,
+  email: "tayobongmarie@gmail.com",
+  calendlyUrl: "https://facebook.com/mariegar.tayobong",
   blogUrl: "https://blog.yoursite.com",
   linkedin: "https://linkedin.com/in/yourprofile",
-  github: "https://github.com/yourprofile",
+  github: "https://github.com/Mariegar",
   instagram: "https://instagram.com/yourprofile",
 };
 
 export const heroBadges: { label: string; href: string; subtitle?: string }[] = [];
 
-export const about = `I am a full-stack software engineer with hands-on experience in end-to-end product development, from requirements gathering and system planning to implementation, optimization, and long-term maintenance. I am currently part of ISySS-CDM, a three-year project where I work as a senior programmer and take on key responsibilities in data gathering, software development, architecture design, and making sure the codebase remains efficient, scalable, and maintainable as the project grows.
-
-Beyond full-stack engineering, I also have a strong interest in immersive technologies and have previously contributed to a DOST-funded initiative, MARVELTechnologies, which focused on building AR/VR solutions through mining simulation use cases. That experience expanded my perspective on simulation-driven learning and interactive environments, and it strengthened my ability to design solutions across both traditional and emerging platforms.
-
-I also work on mobile development using React Native and Flutter, and I continue to broaden my technical focus through DevOps automation, workflow improvement, and AI-powered solutions that help teams deliver faster, smarter, and with greater consistency.`; 
-
+export const about = `I am a BSIT student who is passionate about web design and front-end development. I enjoy creating visually appealing and user-friendly websites while continuously improving my creativity and programming skills. I am eager to learn modern web technologies and become a professional web designer in the future.`
 export const experience = [
-  { role: "Senior Programmer", company: "ISySS-CDM CSU", year: "2026" },
-  { role: "Systems Analyst", company: "DA-BAFE ABEMIS3.0", year: "2025" },
-  { role: "Part Time Faculty", company: "CCIS-CSU", year: "2024" },
-  { role: "Evaluator", company: "FaMRIA, DA BAFE", year: "2024" },
   {
-    role: "Master of Science in Information Tech",
+    role: "BSIT Student",
     company: "Caraga State University",
-    year: "2024",
+    year: "2026",
   },
-  { role: "Junior Developer", company: "MARVELTechnologies", year: "2022" },
-  { role: "Admin Staff", company: "OWWA Caraga", year: "2019-2022" },
-  { role: "BS Information Technology", company: "Caraga State University", year: "2019" },
-  { role: "Hello World", company: "Started my coding journey", year: "2015" },
+  {
+    role: "Aspiring Web Designer",
+    company: "Learning Front-End Development",
+    year: "Present",
+  },
+  {
+    role: "ESL Teacher",
+    company: "Native Camp",
+    year: "2025",
+  },
+  {
+    role: "Capstone Developer",
+    company: "Craftify Project",
+    year: "2025",
+  },
 ];
 
 export const techStack = {
   frontend: [
+    "HTML",
+    "CSS",
     "JavaScript",
-    "TypeScript",
     "React",
-    "Next.js",
-    "Tailwind CSS",
   ],
-  backend: ["Node.js", "Python", "PostgreSQL", "MongoDB"],
-  devops: ["AWS", "Docker", "Kubernetes", "GitHub Actions"],
+
+  backend: [
+    "PHP",
+    "Laravel",
+  ],
+
+  database: [
+    "MySQL",
+    "PostgreSQL",
+  ],
+
+  devops: [
+    "GitHub",
+    "Vercel",
+  ],
+
   modeling: [
-    "3D Modeling",
-    "Blender",
-    "Animation",
-    "Texture Editing",
-    "Unity Game Engine",
-    "C#",
+    "Figma",
+    "Canva",
+  ],
+
+  tools: [
+    "VS Code",
+    "XAMPP",
   ],
 };
 
 export const projects = [
-  { name: "ISySS-CDM", description: "CSU & PNP collaborative system platform", url: "https://isyss-cdm.web.app/", domain: "isyss-cdm.web.app" },
-  { name: "ABEMIS 3.0", description: "Agricultural & Biosystems Engineering Management Information System", url: "https://abemis-front.vercel.app/", domain: "abemis-front.vercel.app" },
-  { name: "MARVEL Technologies", description: "AR/VR technology initiative and simulation platform", url: "https://chci.carsu.edu.ph/marvel-technologies/", domain: "chci.carsu.edu.ph" },
-  { name: "DYNAMIS Workout Tracker", description: "AI-powered workout tracker", url: "https://dynamis-app.online", domain: "dynamis-app.online" },
+  {
+    name: "Craftify",
+    description: "An e-commerce platform for wooden products with interactive map and seller locator.",
+    url: "https://github.com/Mariegar/Craftify",
+    domain: "github.com",
+  },
+
+  {
+    name: "Recipe Website",
+    description: "A recipe-sharing website built using React.js with login, saving, and posting features.",
+    url: "https://github.com/Mariegar/recipe-website",
+    domain: "github.com",
+  },
+
+  {
+    name: "PHP Login System",
+    description: "A simple PHP login and registration system with MySQL database.",
+    url: "https://github.com/Mariegar/PHP-Log-in-system",
+    domain: "github.com",
+  },
+
+  {
+    name: "Portfolio Website",
+    description: "My personal portfolio website showcasing projects and skills.",
+    url: "https://github.com/Mariegar/portfolio-project",
+    domain: "github.com",
+  },
 ];
 
-export const certifications: {
-  name: string;
-  issuer: string;
-  href: string;
-  year?: string;
-}[] = [
+export const certifications = [
   {
-    name: "SPARK Technical Training for Blockchain Cryptocurrency Specialist Certification",
-    issuer: "Department of Information and Communications Technology",
-    href: "#",
+    name: "HTML & CSS Certificate",
+    issuer: "freeCodeCamp",
+    href: "https://freecodecamp.org",
+    year: "2025",
   },
+
   {
-    name: "Coursera UX/UI Certification",
-    issuer: "Google",
-    href: "#",
+    name: "Responsive Web Design",
+    issuer: "Coursera",
+    href: "https://coursera.org",
+    year: "2025",
   },
+
   {
-    name: "Project Management",
-    issuer: "University of the Philippines",
-    href: "#",
+    name: "Frontend Development Basics",
+    issuer: "Udemy",
+    href: "https://udemy.com",
+    year: "2025",
   },
 ];
 
@@ -103,7 +142,16 @@ export const recommendations = [
 
 export const memberships = [
   {
-    name: "Philippine Society of IT Educators – Caraga Chapter",
-    href: "https://psite.org/",
+  name: "BSIT Student Community",
+  href: "https://carsu.edu.ph",
+}
+];
+
+export const gallery = [
+  {
+    src: "/webpage.png",
+  },
+  {
+    src: "/webpage2.png",
   },
 ];
